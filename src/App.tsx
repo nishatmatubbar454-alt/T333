@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const AD_SRCDOC = `<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;display:flex;justify-content:center;align-items:center;background:transparent;}</style></head><body><script type='text/javascript'>atOptions = {'key' : '9120e6932cff4b0757e097740b2e83a4','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script type='text/javascript' src='https://glamourpicklessteward.com/9120e6932cff4b0757e097740b2e83a4/invoke.js'></script></body></html>`;
+const AD_SRCDOC = `<!DOCTYPE html><html><head><meta charset='utf-8'><style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;display:flex;justify-content:center;align-items:center;background:transparent;}</style></head><body><script type='text/javascript'>atOptions = {'key' : '911ee250303f0d466e6e2cab58b077e0','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script type='text/javascript' src='https://bauval.org/22/911ee250303f0d466e6e2cab58b077e0'></script></body></html>`;
 
 export default function App() {
   useEffect(() => {
