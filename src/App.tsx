@@ -122,7 +122,7 @@ export default function App() {
 
           {/* WhatsApp */}
           <a
-            href="https://whatsapp.com/channel/0029Vb7fVTzDzgT78gexpV3V"
+            href="https://whatsapp.com/channel/0029Vb9yJ2s9cDDZTm9ScG0a"
             target="_blank"
             rel="noopener noreferrer"
             className="social-card"
